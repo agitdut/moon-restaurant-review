@@ -9,15 +9,16 @@ Standard library only, no network, no input files.
 import os
 
 REVIEW = (
-    # One sentence, one fresh comic idea: haute cuisine transplanted to
-    # the Moon, where the ritual is flawless and the substance is dust.
-    # Room (silent crater), service (helmeted waiter), dishes (twelve
-    # courses of grey dust under French names), bill (oxygen line item),
-    # verdict (two stars) with the punchline landing on the last clause.
-    "The crater dining room is silent, the helmeted waiter serves "
-    "twelve courses of grey dust under French names, and the bill "
-    "\u2014 \u00a3480, plus a line for the oxygen \u2014 earns the place "
-    "two stars: one for the view of Earth, one for the nerve."
+    # One sentence, one fresh comic idea: the coerced return. The critic
+    # has already booked again -- not for the cooking, but because the
+    # restaurant holds his spacesuit and the walk home has no air.
+    # Room (hushed crater), service (helmeted waiter who never speaks),
+    # dishes (grey dust under French names), verdict + ironic
+    # recommendation, punchline landing on the final clause.
+    "The crater dining room is hushed, the helmeted waiter never "
+    "speaks, the food is grey dust under French names, and I have "
+    "booked my return \u2014 not for the cooking, but because "
+    "the cloakroom holds my spacesuit and the walk home has no air."
 )
 
 
