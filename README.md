@@ -15,7 +15,7 @@ every run writes the exact same bytes.
 
 ## The review
 
-> The crater dining room is hushed, the helmeted waiter never speaks, the food is grey dust under French names, and I have booked my return — not for the cooking, but because the cloakroom holds my spacesuit and the walk home has no air.
+> The crater dining room is silent, the helmeted waiter serves twelve courses of grey dust under French names, and the bill — £480, plus a line for the oxygen — earns the place two stars: one for the view of Earth, one for the nerve.
 
 ## Verify determinism
 
